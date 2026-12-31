@@ -137,6 +137,30 @@
           "url": "https://forms.gle/ec7JFrM77EsHhqzD6"
         }
       ]
+    },
+    {
+      "slug": "genie-assist",
+      "name": "GenieAssist: AI Browser Assistant",
+      "category": "Creating Apps",
+      "tagline": "Chat with web pages in a browser side panel. Use your own OpenAI-compatible API to research, inspect, and act on the web.",
+      "description": "An AI Assistant in your browser side panel. Connect an OpenAI-compatible API endpoint and model you choose, then ask questions about web pages, research topics, or perform supported browser actions.",
+      "accentColor": "#f97316",
+      "ctaText": "Chat with GenieAssist",
+      "logo": "../assets/genieassist.png",
+      "url": "#",
+      "shortUrl": "https://links.0it.in/genie-assist/",
+      "links": [
+        {
+          "icon": "playstore",
+          "label": "Download GenieAssist",
+          "url": "https://chromewebstore.google.com/detail/genieassist-ai-browser-as/efopopbjlinfoohhamlgnapokflmkfjd"
+        },
+        {
+          "icon": "feedback",
+          "label": "Provide your feedback",
+          "url": "https://forms.gle/VRpT51MJtrF8zsG96"
+        }
+      ]
     }
   ]
 }
