@@ -152,8 +152,18 @@
       "links": [
         {
           "icon": "playstore",
-          "label": "Download GenieAssist",
+          "label": "Download GenieAssist - Chrome",
           "url": "https://chromewebstore.google.com/detail/genieassist-ai-browser-as/efopopbjlinfoohhamlgnapokflmkfjd"
+        },
+        {
+          "icon": "edge",
+          "label": "Download GenieAssist - Edge",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/genieassist-ai-browser-as/cjdhchbilbigicbgfdgkiocmapiidkjf"
+        },
+        {
+          "icon": "genieassist.png",
+          "label": "About GenieAssist",
+          "url": "https://itechgenie.com/myblog/genie-assist"
         },
         {
           "icon": "feedback",

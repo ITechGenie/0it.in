@@ -123,9 +123,11 @@ build_footer() {
 build_link_btn() {
   local icon="$1" label="$2" url="$3" icon_base="$4"
   local tpl; tpl=$(read_tpl "partials/link-btn.tpl")
+  local icon_file="$icon"
+  [[ "$icon_file" == *.* ]] || icon_file="${icon_file}.svg"
   tpl=$(replace_placeholder "$tpl" "LINK_URL"   "$url")
   tpl=$(replace_placeholder "$tpl" "LINK_LABEL" "$label")
-  tpl=$(replace_placeholder "$tpl" "ICON_PATH"  "${icon_base}${icon}.svg")
+  tpl=$(replace_placeholder "$tpl" "ICON_PATH"  "${icon_base}${icon_file}")
   echo "$tpl"
 }
 
